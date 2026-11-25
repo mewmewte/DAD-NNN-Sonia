@@ -30,10 +30,40 @@ Storyboard du projet : (comment va fonctionner le projet complet ?)
 Identifier et lister les composants nécessaires (carte électronique, fils, clavier, écran etc) pour acheter si besoin
 
 
+24.11
+
+On a commencé à évoquer l'installation finale du projet, avec deux idées 
+![image](files/Users/sonia/Documents/GitHub/DAD-NNN-Sonia/img/idee1.jpg)
+![image](files/Users/sonia/Documents/GitHub/DAD-NNN-Sonia/img/idee2.jpg)
+
+On a travaillé sur la maquette du site qui retranscrira les messages, pour l'instant seulement sur la disposition, choix typo etc
+![image](files/Users/sonia/Documents/GitHub/DAD-NNN-Sonia/img/maquette.jpg)
+
+25.11
+
+Programme : approfondir la maquette des messages
+  -> revoir la disposition des blocs de texte, mettre plus d'info, trouver un fond ?
+  -> commencer à penser le petit manuel d'utilisation de la machine
+
+  -> faire une page web de ce qui se passera sur l'écran (Julie)
+
+On s'est défini une direction artistique pour le graphisme avec une première version de l'oeil qui sera animé plus tard
+![image](files/Users/sonia/Documents/GitHub/DAD-NNN-Sonia/img/visuel.jpg)
+
+Je me suis occupée de la page web et on en a fait une première version qui affiche simplement le texte au centre et qui change toutes les 30sec.
+
+
+
+
+  
 
 
 
 
 
 
-entrepige
+
+
+
+
+  
