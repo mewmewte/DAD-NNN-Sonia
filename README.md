@@ -33,7 +33,7 @@ Identifier et lister les composants nécessaires (carte électronique, fils, cla
 24.11
 
 On a commencé à évoquer l'installation finale du projet, avec deux idées 
-![image](files/Users/sonia/Documents/GitHub/DAD-NNN-Sonia/img/idee1.jpg)
+![image](idee1.jpg)
 ![image](files/Users/sonia/Documents/GitHub/DAD-NNN-Sonia/img/idee2.jpg)
 
 On a travaillé sur la maquette du site qui retranscrira les messages, pour l'instant seulement sur la disposition, choix typo etc
