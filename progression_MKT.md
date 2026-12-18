@@ -368,10 +368,10 @@ Remarque importante !
 
 Bilan travail de groupe : 
 
-Je trouve qu'on s'est assez mal organisé, surout sur la dernière semaine. Les tâches étaients parfois complex dans le sens qu'on avait du mal a comprendre le problème qu'on se mettait à deux dessus, ce qui nous faisait prendre du retard. Pour ma pars je sais que je travaille assez lentement ce qui fait que j'ai du accumulé du retard de production sur les semaines. 
+Je trouve qu'on s'est assez mal organisés, surtout sur la dernière semaine. Les tâches étaient parfois complexes, dans le sens où on avait du mal à comprendre le problème et qu'on se mettait à deux dessus, ce qui nous faisait prendre du retard. Pour ma part, je sais que je travaille assez lentement, ce qui fait que j'ai dû accumuler du retard de production au fils des semaines.
 
-Cependant je penses qu'il n'y a pas tant un réel maque de travail mais que cela résulte surtout d'un manque d'organisation, qu'on ne nie pas. Le fait de faire appel a différentes pratiques qu'on fait pour la première fois comme l'atelier prototypage pour les impressions 3D, la soudure, Procreate Dream, et aussi la précision à avoir sur les models 3D. 
+Cependant, je pense qu'il n'y a pas tant un réel manque de travail que cela résulte surtout d'un manque d'organisation, ce que nous ne nions pas. Nous avons dû faire appel à différentes pratiques que nous faisions pour la première fois, comme l'atelier prototypage pour les impressions 3D, la soudure, Procreate Dreams, et aussi la précision requise sur les modèles 3D.
 
-Notre projet nous as demandé du travail que je ne trouve pas absent pour autant. Et je ne suis pas d'acord sur le fait de dire que nous avons moins fourni que nos camarades, car chaque projet n'a pas demandé le même niveau d'effort que ce sois parce que tout le monde ne faisaient pas appel à d'autre pratique/ateliers ou simplement parce que ce n'etait pas nécessaire pour dans leur projet. 
+Notre projet nous a demandé du travail, que je ne trouve pas absent pour autant. Et je ne suis pas d'accord pour dire que nous avons moins fourni que nos camarades, car chaque projet n'a pas demandé le même niveau d'effort, que ce soit parce que tout le monde ne faisait pas appel à d'autres pratiques/ateliers, ou simplement parce que ce n'était pas nécessaire dans leur projet.
 
-L'installation à très certainement joué en notre défaveur car une partie du travail n'as pas été montré ce qui est dommage pour nous mais il le sera dans le github.
+L'installation a très certainement joué en notre défaveur, car une partie du travail n'a pas été montrée, ce qui est dommage pour nous, mais elle le sera dans le GitHub.
