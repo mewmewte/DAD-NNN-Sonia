@@ -13,18 +13,15 @@ L'idee de hacker une machine à écrire est venu pendant un workshop dédié à 
 Comme références nous avons :
 
 [My Google Search History](https://www.albertinemeunier.net/my-google-search-history) d'Albertine Menunier (2006-2022) 
+<img src="img/REF_my-google-search-history.jpg" alt="image" width="700">
 
-![image](img/REF_my-google-search-history.jpg)
 
 La page web [Clickclickclick.click](https://clickclickclick.click/#7388e2856c3823df2bb5eae4b68d2299), produit par Roel Wouters & Luna Maurer (2016)
-
-![image](img/REF_click.png)
-
+<img src="img/REF_click.png" alt="image" width="700">
 
 
 Le projet de Vegard et Gaute Gamnes https://makezine.com/projects/hack-a-typewriter-to-tweet-what-you-type/
-
-![image](img/REF_typewritter.jpg)
+<img src="img/REF_typewritter.jpg" alt="image" width="700">
 
 Ces deux premières références nous intérésse car elle traitent vraiment de l'idée de laisser une trace invisible sur internet et que toutes données peuvent être récupéré sans qu'on en prenne vraiment conscience. Pour la dernière c'est davantage dans l'idée plastique qu'elle a nourrit notre projet. Méler un objet analogique à une surveillance nous a tout de suite intéréssée et c'est vraiment ce projet qui nous a donner envie de nous lancé nous aussi. 
 
@@ -80,13 +77,14 @@ Identifier et lister les composants nécessaires (carte électronique, fils, cla
 
 Aujourd'hui on a commencé à évoquer l'installation finale du projet, avec deux idées : 
 
-![image](img/idee1.jpg)
+<img src="img/idee1.jpg" alt="image" width="700">
 
 Proposition n°1 
 
 Un grand rideau entoure la table, laisant une ouverture pour laisser les personnes s'installer sur le tabouret. Sur la table est disposé la machine à écrire avec à côté d'elle un fanzine qui syntétise son utilisation. Derriere le rideau se trouve un grand écran qui retranscrit tout ce qui à été tappé à la machine. Ici l'installation force les utilsateurs à d'abord entré, tester, écrire sur la machine. Seulement après ils décrouvrirons la double facette de cette intallation en décourvant l'écran qui diffuse ce q'ils ont écrit.
 
-![image](img/idee2.jpg)
+<img src="img/idee2.jpg" alt="image" width="700">
+
 
 Proposition n°2
 
@@ -116,11 +114,12 @@ Programme : approfondir la maquette des messages
 
 On s'est défini une direction artistique pour le graphisme avec une première version de l'oeil qui sera animé plus tard
 
-![image](img/visuel.jpg)
+<img src="img/visuel.jpg" alt="image" width="700">
 
 Références graphique pour l'oeil (retrouver les créateurs)
 
-![image](img/IMG_JULIE_ref.jpg)
+<img src="img/IMG_JULIE_ref.jpg" alt="image" width="700">
+
 
 Je me suis occupée de la page web et on en a fait une première version qui affiche simplement le texte au centre et qui change toutes les 30sec.
 
@@ -139,36 +138,42 @@ On à récupéré la machine à écrire hier, et aujourd'hui je m'occupe de pren
 -> croquis précis du matériel nécessaire
 
 -> nettoyage
-![image](img/note1.jpeg)
 
+<img src="img/note1.jpeg" alt="image" width="700">
 
-![image](img/note2.jpeg)
+<img src="img/note2.jpeg" alt="image" width="700">
+
 
 J'ai commencé par voir si elle était en bon état de marche, et rien à signaler. J'ai identifié le nombre de touche qu'on veux rendre fonctionnel (toutes dans notre cas), ce  qui nous fait un total de 42 touches.
 
 J'ai cherché la façon la plus simple pour nous d'installer le dispositif à l'interieur de la machine. Et contrairement au tuto, il est préférable de s'implanter par le bas. Lorsqu'on appuie sur une des touches, la tige de métal sort en évidence et pourrait permettre un potentiel contact. 
 
 Mais pour ça il faut réaliser en amont une piece en 3D.
-![image](img/olympia/IMG_12.jpeg)
+<img src="img/olympia/IMG_12.jpeg" alt="image" width="700">
 
 
-![image](img/IMG_tige_metal.jpeg)
+<img src="img/IMG_tige_metal.jpeg" alt="image" width="700">
+
 
 En attandant, Julie continue l'animation de l'oeil :
 
-![image](img/IMG_JULIE_planche_regard.png)
+<img src="img/IMG_JULIE_planche_regard.png" alt="image" width="700">
+
 
 Planche du parcours de l'oeil, dans l'idéal il y aurait 3 parcous différents pour rendre l'animation plus diversifié et moins mécanique.
 
-![image](img/IMG_JULIE_planche_anim.png)
+<img src="img/IMG_JULIE_planche_anim.png" alt="image" width="700">
 
 Pour l'animation julie s'est exercé à Procreate Dream, un logiciel sur Ipad d'animation 2D. Elle à réalisé une planche de progression des outils qu'elle à utilisé pour travailler.
 
 Pour ce qui est du design :
 
-![image](img/IMG_JULIE_regard1.jpg)
-![image](img/IMG_JULIE_regard2.jpg)
-![image](img/IMG_JULIE_regard3.jpg)
+<img src="img/IMG_JULIE_regard1.jpg" alt="image" width="700">
+
+<img src="img/IMG_JULIE_regard2.jpg" alt="image" width="700">
+
+<img src="img/IMG_JULIE_regard3.jpg" alt="image" width="700">
+
 
 Julie à proposé 3 différentes version qui sont des bonnes pistes pour la suite des animations. Ils restes cependants quelques retouches à faire pour que le texte sois bien lisible. 
 
@@ -196,16 +201,18 @@ Julie à proposé 3 différentes version qui sont des bonnes pistes pour la suit
 
 -> Faire des tests miniature du dispositif (avec documentation)
 
-![image](img/plan_dispositif.jpg)
+<img src="img/plan_dispositif.jpg" alt="image" width="700">
+
 
 
 J'ai commencé par prendre les mesures des parties de la machine qui m'intéresse. A terme on voudrais realiser un support en impression 3D qu'on viendrait aimanté sous la machine.
 
 Pour se projeter d'avantage, j'ai commencé à réaliser une maquette en papier de ce à quoi pourrait ressembler le support en impression 3D. Le but était de pouvoir se rendre compte de sa taille mais aussi de définir plus précisement ses dimensions, sa position, la façon d'on elle sera fixé à la machine et surtout de définir l'écart entre le support et les tiges de métal des caractères pour qu'elles soient suffisament proche pour effectuer un contact.
 
-![image](img/maquette_papier1.jpeg)
+<img src="img/maquette_papier1.jpeg" alt="image" width="700">
 
-![image](img/maquette_papier2.jpeg)
+<img src="img/maquette_papier2.jpeg" alt="image" width="700">
+
 
 
     -> elle n'est pas terminé et a plein de défaut, à retravailler 
@@ -217,19 +224,23 @@ On a travaillé toutes les deux sur le circuit éléctronique en commençant par
 Liste : 
 
     -> diode - jumper - pince croco - ressistance - breadboard - pile - scotch de cuivre
+    
+<img src="img/IMG_192.jpeg" alt="image" width="700">
 
-![image](img/IMG_192.jpeg)
 
-![image](img/IMG_194.jpeg)
+<img src="img/IMG_194.jpeg" alt="image" width="700">
+
 
 Une fois que c'était bon, on a ajouté le scotch de cuivre
 
-![image](img/IMG_200.jpeg)
+<img src="img/IMG_200.jpeg" alt="image" width="700">
+
 
 
 Et après ça, on a dérivé notre test avec deux bouts de papier, avec une face chacun de scotch de cuivre, qui rentrent en contact.
 
-![image](img/IMG_recap_outils.jpg)
+<img src="img/IMG_recap_outils.jpg" alt="image" width="700">
+
 
 
 Pour demain //
@@ -250,13 +261,21 @@ Oral mi-parcours, sur le temps restant on a nettoyé la machine
 
 Aujourd'hui on a appliqué le dispositif test directement sur la machine. On s'est d'ailleurs rendue compte qu'il faudra isolé les tiges métaliques car elles sont conductible.
 
+<img src="img/IMG_co_off.jpeg" alt="image" width="700">
 
-![image](img/IMG_co_off.jpeg)
-![image](img/IMG_co_on.jpeg)
-![image](img/IMG_co2_off.jpeg)
-![image](img/IMG_co2_on.jpeg)
-![image](img/IMG_co_machine_dessous.jpeg)
-![image](img/IMG_connectique_schema.jpg)
+<img src="img/IMG_co_on.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_co2_off.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_co2_on.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_co_machine_dessous.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_connectique_schema.jpg" alt="image" width="700">
 
 
 Schéma du circuit réalisé par Julie
@@ -273,20 +292,27 @@ Faire le support sur Blender le week-end pour l'impression dès Lundi 9h.
 
 RDV annulé la veille alors aujourd'hui on se concentre sur le support 3D. J'ai repris les dimensions au clair parce que j'ai constaté quelques erreurs pour réaliser la forme.
 
-![image](img/IMG_suport_croquis1.jpeg)
-![image](img/IMG_suport_croquis2.jpeg)
+<img src="img/IMG_suport_croquis1.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_suport_croquis2.jpeg" alt="image" width="700">
+
 
 J'ai fais une premiere version sur Blender du support que Julie est venu retravailler.
 
 Première version que j'ai réalisé
 
-![image](img/IMG_blender_V1.png)
+<img src="img/IMG_blender_V1.png" alt="image" width="700">
+
 
 Version finale faite par Julie
 
-![image](img/IMG_support_ju1.png)
-![image](img/IMG_support_ju3.png)
-![image](img/IMG_support_ju2.png)
+<img src="img/IMG_support_ju1.png" alt="image" width="700">
+
+<img src="img/IMG_support_ju3.png" alt="image" width="700">
+
+<img src="img/IMG_support_ju2.png" alt="image" width="700">
+
 
 On a pensé à ajouté un emplacement pour y inserer l'aimant qui servira à faire tenir le support en place sous la machine. Seulement on s'est rendue compte qu'au vu de la façon dont le support sera imprimé (à l'horizontal posé sur un côté), y placer notre aimant ne permettra pas à la buse de progresser correctement. La solution B est dont de simplement percer à la perceuse un trou, et on viendra y coller nos aimants.
 
@@ -300,14 +326,16 @@ Aujourd'hui on commence l'impression 3D.
 
 Pour placer nos fentes régulièrement, on as pris les mesures des tiges de métal : 
 
-![image](img/IMG_suport_croquis3.jpeg)
+<img src="img/IMG_suport_croquis3.jpeg" alt="image" width="700">
+
 
 
 Seulement, j'ai beau les reprendres encore et encore, il y a toujours quelque chose qui bloque et en l'ocurence ici on ne tombait pas sur les mêmes mesures. On pense que c'est parce que nos tiges ne sont pas toutes à la même distance entre elles, ce qui fausse les calculs. Pour ce faire Robin nous as donné une technique, faire une photo de face des tiges de la machine à écrire pour uriliser cette photo comme référence sur Blender et se caler sur ça. Cette technique nous as à peu près aidé pour placer les emplacements du scotch, mais cela reste aproximatif. Cepedant ça a faussé la taille du support, ce qui fait qu'a l'impression on a eu quelques coquille. 
 
 Déjà il y avait des problèmes sur le model 3D, trop discret qu'on avait pas aperçu, ce qui à engendré un soucis sur le Slicer qu'on à du coup pas compris, comme c'est un nouveau logiciel pour nous, on ne repère pas imediatement les problèmes.
 
-![image](img/IMG_fail_3Dprint.jpeg)
+<img src="img/IMG_fail_3Dprint.jpeg" alt="image" width="700">
+
 
 
 On a donc obtenu une premiere version raté du support. Et c'est qu'on s'est rendue compte que la taille n'allait pas non plus à cause de l'image de référence qui n'est pas une technique si fiable, en tout cas d'après notre expérience.
@@ -318,9 +346,14 @@ Etant trop tard pour lancé une nouvelle impression, on prend RDV pour mercredi 
 
 Le support à été imprimé ce matin à 11h et il est à la bonne taille. Seule remarque, il n'est pas assez profond pour faire un contact assumé entre le scotch et les tiges, on l'a poncé pour réduire cet écart.
 
-![image](img/IMG_3D.jpeg)
-![image](img/IMG_support1.jpeg)
-![image](img/IMG_support2.jpeg)
+<img src="img/IMG_3D.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_support1.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_support2.jpeg" alt="image" width="700">
+
 
 Le support rentre parfaitement.
 
@@ -330,8 +363,9 @@ Par manque de temps on décide de continuer et terminer toutes les soudures le l
 
 ## 10.12
 
-![image](img/IMG_cable_support.jpeg)
-![image](img/IMG_scotch_machine.jpeg)
+<img src="img/IMG_cable_support.jpeg" alt="image" width="700">
+
+<img src="img/IMG_scotch_machine.jpeg" alt="image" width="700">
 
 
 Aujourd'hui on s'est pris toute l'aprem pour terminer la soudure et pour demain on connecte le tout pour que la page web fonctionne avec la machine à écrire.
@@ -340,11 +374,20 @@ Aujourd'hui on s'est pris toute l'aprem pour terminer la soudure et pour demain 
 
 Rendu du projet, visuel de l'accrochage :
 
-![image](img/IMG_rendu1.jpeg)
-![image](img/IMG_rendu2.jpeg)
-![image](img/IMG_rendu3.jpeg)
-![video](img/IMG_rendu4.MOV)
-![video](img/IMG_rendu5.MOV)
+<img src="img/IMG_rendu1.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_rendu2.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_rendu3.jpeg" alt="image" width="700">
+
+
+<img src="img/IMG_rendu4.MOV" alt="video" width="700">
+
+
+<img src="img/IMG_rendu5.MOV" alt="video" width="700">
+
 
 Par manque de matériel, nous avons pas pu obtenir un écran pour diffuser ce qui est écrit, on as donc fait le choix de garder un de nos mac.
 
