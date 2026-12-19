@@ -166,6 +166,8 @@ Planche du parcours de l'oeil, dans l'idéal il y aurait 3 parcous différents p
 
 Pour l'animation julie s'est exercé à Procreate Dream, un logiciel sur Ipad d'animation 2D. Elle à réalisé une planche de progression des outils qu'elle à utilisé pour travailler.
 
+<img src="img/CompletNNN3.mov" alt="video" width="700">
+
 Pour ce qui est du design :
 
 <img src="img/IMG_JULIE_regard1.jpg" alt="image" width="700">
